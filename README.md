@@ -11,6 +11,7 @@ Da comunicação, trago a experiência de pesquisar, organizar informações e e
 ## Ferramentas
 - Python
 - Excel e Power BI (nível intermediário)
+- SQL
 
 ## Próximos passos
 - Aprofundar os estudos em back-end e inteligência artificial
